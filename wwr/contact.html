@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contant Us | Whitewater Rafting</title>
-    <meta name="description" content="Contact White Water Rafting Company for general inquiries, reservationquestions, or website suggestions, and view our contact details and team.">
+    <title>Contact Us | Whitewater Rafting</title>
+    <meta name="description" content="Contact White Water Rafting Company for general inquiries, reservation, questions, or website suggestions, and view our contact details and team.">
     <meta name="author" content="Amenyo Jnr. Ametewee">
 
     <link rel="stylesheet" href="styles/rafting.css">
@@ -55,21 +55,19 @@
 
                     <fieldset>
                         <legend>Message Purpose:</legend>
+                        <input type="radio" id="inquiry-general" name="inquiryType" value="general">
+                        <label for="inquiry-general">General Inquiry</label>
 
-                        <label>
-                            <input type="radio" name="purpose" value="general">
-                            General Inquiry
-                        </label>
+                        <input type="radio" id="inquiry-reservation" name="inquiryType" value="reservation">
+                        <label for="inquiry-reservation">Reservation</label>
 
-                        <label>
-                            <input type="radio" name="purpose" value="reservation">
-                            Reservation Question
-                        </label>
+                        <input type="radio" id="inquiry-feedback" name="inquiryType" value="feedback">
+                        <label for="inquiry-feedback">Website Suggestion</label>
 
-                        <label>
-                            <input type="radio" name="purpose" value="suggestion">
-                            Website Suggestion
-                        </label>
+                        <input type="checkbox" id="newsletter-opt-in" name="newsletter">
+                        <label for="newsletter-opt-in">Subscribe to updates</label>
+
+
                     </fieldset>
 
                     <label for="message">Your Message:</label>
